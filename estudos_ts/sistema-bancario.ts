@@ -7,6 +7,11 @@ function sacar(valor: number): number {
 
     if(valor >saldo){
         throw new Error("Saldo insuficiente!");
+        
     }
-    //amanha termino
+    console.log("Saque realizado com sucesso!");
+    saldo -= valor;
+    return saldo;
+
+    
 }
